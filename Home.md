@@ -32,4 +32,5 @@ Dyniso does require access to a compatible FFT library on your system. Options i
 * SGI Complib
 * Cray FFT libraries
 * And it is easy to implement interfaces to other FFT libraries.
-For more information, see Introduction to Dyniso.
+
+For more information, see [https://github.com/sscollis/dyniso/blob/master/README.md](Introduction to Dyniso).
