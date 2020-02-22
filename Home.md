@@ -7,11 +7,11 @@ Dyniso currently does not support MPI-type parallelism which effectively limits 
 The primary features of Dyniso:
 
 * Incompressible Navier-Stokes equations
-** Large-Eddy Simulation (LES) using
-** Constant coefficient Smagorinsky model
-** Dynamic Smagorinsky model
-** Fourier pseudo-spectral method in space
-** RK2, RK3, and explicit Euler time integration
+ * Large-Eddy Simulation (LES) using
+ * Constant coefficient Smagorinsky model
+ * Dynamic Smagorinsky model
+ * Fourier pseudo-spectral method in space
+ * RK2, RK3, and explicit Euler time integration
 * Variety of initial conditions
 ** Synthetic turbulence initial condition
 ** Taylor-Green vortex initial condition
