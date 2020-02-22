@@ -24,7 +24,7 @@ The primary features of Dyniso:
   * GCC (with Gfortran) on Linux and Darwin
   * ICC (with ifort) on Linux
   * IRIX (hard to find nowadays)
-* Visualization output in Plot3d format, recommend using [Paraview](https://www.paraview.org)
+* Visualization output in Plot3d format, recommend using [Paraview](https://www.paraview.org).
 
 Dyniso does require access to a compatible FFT library on your system. Options include:
 * FFTW v2
@@ -33,4 +33,4 @@ Dyniso does require access to a compatible FFT library on your system. Options i
 * Cray FFT libraries
 * And it is easy to implement interfaces to other FFT libraries.
 
-For more information, see [Dyniso Build and Installation Guide](https://github.com/sscollis/dyniso/blob/master/README.md).
+For more information, see [Dyniso Installation and Usage Guide](https://github.com/sscollis/dyniso/blob/master/README.md).
