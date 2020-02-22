@@ -7,23 +7,23 @@ Dyniso currently does not support MPI-type parallelism which effectively limits 
 The primary features of Dyniso:
 
 * Incompressible Navier-Stokes equations
-* Large-Eddy Simulation (LES) using
-* Constant coefficient Smagorinsky model
-* Dynamic Smagorinsky model
-* Fourier pseudo-spectral method in space
-* RK2, RK3, and explicit Euler time integration
+** Large-Eddy Simulation (LES) using
+** Constant coefficient Smagorinsky model
+** Dynamic Smagorinsky model
+** Fourier pseudo-spectral method in space
+** RK2, RK3, and explicit Euler time integration
 * Variety of initial conditions
-* Synthetic turbulence initial condition
-* Taylor-Green vortex initial condition
-* Restart capability
+** Synthetic turbulence initial condition
+** Taylor-Green vortex initial condition
+** Restart capability
 * Fortran90 implementation with:
-* OpenMP loop-level parallelism
-* Support for vectorization (SSE)
-* Single or double precision support
+** OpenMP loop-level parallelism
+** Support for vectorization (SSE)
+** Single or double precision support
 * Builds with:
-* GCC (with Gfortran) on Linux and Darwin
-* ICC (with ifort) on Linux
-* IRIX (hard to find nowadays)
+** GCC (with Gfortran) on Linux and Darwin
+** ICC (with ifort) on Linux
+** IRIX (hard to find nowadays)
 * Visualization output in Plot3d format
 
 Dyniso does require access to a compatible FFT library on your system. Options include:
