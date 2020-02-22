@@ -1,7 +1,7 @@
 Dyniso is intended to be a very-simple, 3d homogeneous, isotropic turbulence simulator using OpenMP (SMP node-level parallelization) with the primary purpose to serve as an educational example.
 
 ---
-![Isosurface of Vorticity magnitude](https://github.com/sscollis/dyniso/blob/master/docs/homo-iso-vort.png =100x)
+![Isosurface of Vorticity magnitude](https://github.com/sscollis/dyniso/blob/master/docs/homo-iso-vort.png)
 #### Isocontours of vorticity magnitude
 ---
 
