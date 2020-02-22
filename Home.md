@@ -2,7 +2,7 @@ Dyniso is intended to be a very-simple, 3d homogeneous, isotropic turbulence sim
 
 <p align="center">
 <img src="https://github.com/sscollis/dyniso/blob/master/docs/homo-iso-vort.png" height="50%" width="50%">
-<br>Isocontours of vorticity magnitude</p>
+<br><b>Isocontours of vorticity magnitude</b></p>
 
 Dyniso currently does not support MPI-type parallelism which effectively limits its use to rather small problems. There are other, open-source isotropic turbulence codes that have more features and that support MPI domain-decomposition parallelism that are likely better for more serious use and you are encouraged to explore those projects.
 
